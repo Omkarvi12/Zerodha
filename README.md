@@ -1,4 +1,4 @@
 # Zerodha
-treadind website
+treading website
 # Student
 Omkar Vishwakarma
